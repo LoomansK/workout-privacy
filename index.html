@@ -3,21 +3,187 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Titanrep</title>
+<title>Titanrep — Workout Plans &amp; AI Coaching for iPhone</title>
+<meta name="description" content="Titanrep is a barbell-free workout app for iPhone. Machines, cables, and dumbbells, with full programs, target weights figured for you, and AI coaching. Built for iPhone Duo.">
 <style>
-body { font-family: -apple-system, system-ui, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #333; }
-h1 { font-size: 28px; }
-p, li { font-size: 16px; }
-a { color: #0066cc; }
+  :root { --orange:#f97316; --bg:#0b0b0f; --card:#16161d; --text:#f5f5f7; --muted:#a1a1aa; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system, system-ui, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  .wrap { max-width:900px; margin:0 auto; padding:0 20px; }
+  header { padding:64px 0 40px; text-align:center; }
+  h1 { font-size:48px; letter-spacing:-1px; margin:20px 0 8px; }
+  .tagline { font-size:22px; color:var(--muted); max-width:640px; margin:0 auto; }
+  .tagline strong { color:var(--orange); font-weight:600; }
+  img.header { width:100%; border-radius:16px; margin:40px 0 8px; }
+  section { padding:40px 0; }
+  h2 { font-size:30px; letter-spacing:-0.5px; margin-bottom:16px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid #26262f; border-radius:16px; padding:24px; }
+  .card h3 { font-size:19px; margin-bottom:8px; color:var(--orange); }
+  .card p { color:var(--muted); font-size:16px; }
+  .price { text-align:center; }
+  .price .big { font-size:40px; font-weight:700; }
+  .price p { color:var(--muted); }
+  .signup { background:var(--card); border:1px solid #26262f; border-radius:16px; padding:32px 24px; text-align:center; }
+  .signup p { color:var(--muted); max-width:520px; margin:0 auto 20px; }
+  form { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; }
+  input[type=email] { font-size:17px; padding:14px 16px; border-radius:12px; border:1px solid #33333d; background:#0b0b0f; color:var(--text); width:min(340px,100%); }
+  input[type=email]:focus { outline:2px solid var(--orange); border-color:transparent; }
+  button { font-size:17px; font-weight:600; padding:14px 28px; border-radius:12px; border:none; background:var(--orange); color:#fff; cursor:pointer; }
+  button:disabled { opacity:0.6; cursor:default; }
+  #msg { margin-top:16px; font-size:16px; min-height:24px; }
+  #msg.ok { color:#4ade80; }
+  #msg.err { color:#f87171; }
+  .toggle { display:inline-flex; background:#0b0b0f; border:1px solid #33333d; border-radius:999px; padding:4px; margin-bottom:24px; }
+  .toggle button { background:transparent; color:var(--muted); padding:10px 28px; border-radius:999px; font-size:16px; }
+  .toggle button.active { background:var(--orange); color:#fff; }
+  .shots { text-align:center; }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:14px; }
+  .gallery.duo { grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); }
+  .gallery img { width:100%; border-radius:14px; display:block; }
+  footer { padding:40px 0 56px; text-align:center; color:var(--muted); font-size:15px; }
+  footer a { color:var(--muted); margin:0 12px; }
+  footer a:hover { color:var(--orange); }
 </style>
 </head>
 <body>
-<h1>Titanrep</h1>
-<p>Workout Plans &amp; AI Coaching for iPhone.</p>
-<ul>
-<li><a href="/manual/">User Manual</a></li>
-<li><a href="/privacy.html">Privacy Policy</a></li>
-<li><a href="/support.html">Support</a></li>
-</ul>
+<div class="wrap">
+
+  <header>
+    <h1>Titanrep</h1>
+    <p class="tagline">Workout plans &amp; AI coaching for iPhone. <strong>No barbells</strong> — machines, cables, and dumbbells.</p>
+    <img class="header" src="header.jpg" alt="Titanrep on iPhone">
+  </header>
+
+  <section>
+    <h2>Built for the gym you actually go to</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>No barbells, ever</h3>
+        <p>Every program is built for machines, cables, and dumbbells. If your gym has no barbell rack, Titanrep was made for you.</p>
+      </div>
+      <div class="card">
+        <h3>Full programs, 3–6 days</h3>
+        <p>Push / Pull / Legs, Upper / Lower, Full Body, and more. Pick your days per week and the program is ready.</p>
+      </div>
+      <div class="card">
+        <h3>Target weights figured for you</h3>
+        <p>Titanrep reads your history and tells you what weight to lift today, exercise by exercise. No guessing, no notebook math.</p>
+      </div>
+      <div class="card">
+        <h3>AI coaching</h3>
+        <p>Plateaus, fatigue, and undertraining get flagged from your own numbers, with the fix spelled out.</p>
+      </div>
+      <div class="card">
+        <h3>Built for iPhone Duo</h3>
+        <p>A split-view layout that uses the full inner screen, plus a full Apple Watch app.</p>
+      </div>
+      <div class="card">
+        <h3>Machine taken? Swap it</h3>
+        <p>Every exercise has alternates ready. Swap in one tap and your target weight is figured for the replacement.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="shots">
+    <h2>See the app</h2>
+    <div class="toggle" role="tablist">
+      <button id="tab-iphone" class="active" type="button">iPhone</button>
+      <button id="tab-duo" type="button">Duo</button>
+    </div>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <section class="price">
+    <h2>Log your first workout free</h2>
+    <p class="big">$4.99/mo &nbsp;·&nbsp; $29.99/yr</p>
+    <p>7-day free trial on both. Lifetime $89.99.</p>
+  </section>
+
+  <section>
+    <div class="signup">
+      <h2>Get the launch email</h2>
+      <p>Titanrep is coming to the App Store. Leave your email and you'll get one message on launch day. No spam, no list-selling.</p>
+      <form id="waitlist">
+        <input type="email" id="email" placeholder="you@example.com" required autocomplete="email">
+        <button type="submit" id="btn">Sign me up</button>
+      </form>
+      <p id="msg"></p>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/manual/">User Manual</a>
+    <a href="/privacy.html">Privacy Policy</a>
+    <a href="/support.html">Support</a>
+    <p style="margin-top:16px;">© Synthetect LLC</p>
+  </footer>
+
+</div>
+<script>
+  const PROJECT = "titanrep-315cd";
+  const API_KEY = "AIzaSyDUMMY-REPLACED-AT-DEPLOY";
+  const form = document.getElementById("waitlist");
+  const msg = document.getElementById("msg");
+  const btn = document.getElementById("btn");
+
+  async function sha256(text) {
+    const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+    return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, "0")).join("");
+  }
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const email = document.getElementById("email").value.trim().toLowerCase();
+    btn.disabled = true;
+    msg.className = ""; msg.textContent = "Signing you up…";
+    try {
+      const id = await sha256(email);
+      const url = "https://firestore.googleapis.com/v1/projects/" + PROJECT +
+        "/databases/(default)/documents/waitlist?documentId=" + id +
+        "&currentDocument.exists=false&key=" + API_KEY;
+      const res = await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ fields: {
+          email: { stringValue: email },
+          createdAt: { timestampValue: new Date().toISOString() }
+        }})
+      });
+      if (res.ok) {
+        msg.className = "ok";
+        msg.textContent = "You're on the list. Watch your inbox on launch day.";
+        form.reset();
+      } else if (res.status === 409) {
+        msg.className = "ok";
+        msg.textContent = "That address is already on the list.";
+      } else {
+        throw new Error("status " + res.status);
+      }
+    } catch (err) {
+      msg.className = "err";
+      msg.textContent = "Something went wrong. Please try again.";
+    }
+    btn.disabled = false;
+  });
+  const gallery = document.getElementById("gallery");
+  const tabIphone = document.getElementById("tab-iphone");
+  const tabDuo = document.getElementById("tab-duo");
+  let pictures = { iphone: [], duo: [] };
+  function show(kind) {
+    gallery.className = "gallery" + (kind === "duo" ? " duo" : "");
+    gallery.innerHTML = pictures[kind].map((src, i) =>
+      '<img src="' + src + '" alt="Titanrep picture ' + (i + 1) + '" loading="lazy">').join("");
+    tabIphone.classList.toggle("active", kind === "iphone");
+    tabDuo.classList.toggle("active", kind === "duo");
+  }
+  tabIphone.addEventListener("click", () => show("iphone"));
+  tabDuo.addEventListener("click", () => show("duo"));
+  fetch("pictures.json").then(r => r.json()).then(d => { pictures = d; show("iphone"); });
+  tabDuo.addEventListener("click", () => {
+    shot.src = "duo.jpg"; shot.alt = "Titanrep app pictures on iPhone Duo";
+    tabDuo.classList.add("active"); tabIphone.classList.remove("active");
+  });
+</script>
 </body>
 </html>

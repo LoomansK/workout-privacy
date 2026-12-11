@@ -1,0 +1,24 @@
+{
+ "iphone": [
+  "shots/iphone-1.jpg",
+  "shots/iphone-2.jpg",
+  "shots/iphone-3.jpg",
+  "shots/iphone-4.jpg",
+  "shots/iphone-5.jpg",
+  "shots/iphone-6.jpg",
+  "shots/iphone-7.jpg",
+  "shots/iphone-8.jpg",
+  "shots/iphone-9.jpg"
+ ],
+ "duo": [
+  "shots/duo-1.jpg",
+  "shots/duo-2.jpg",
+  "shots/duo-3.jpg",
+  "shots/duo-4.jpg",
+  "shots/duo-5.jpg",
+  "shots/duo-6.jpg",
+  "shots/duo-7.jpg",
+  "shots/duo-8.jpg",
+  "shots/duo-9.jpg"
+ ]
+}
