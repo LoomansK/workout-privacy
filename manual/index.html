@@ -266,7 +266,7 @@
             <tr><td>Home tab</td><td data-label="What it does">The main screen. Your workout totals, your Club Pass, your next workout, your program progress, your personal records, your recent volume, and your last workouts. Start a workout here, or pick up a workout you left unfinished.</td></tr>
             <tr><td>Exercise List</td><td data-label="What it does">Not one of the five tabs — on the iPhone Duo in landscape, it is listed under the Home tab. It is the screen that opens when you start a workout. Each exercise for the workout on its own card.</td></tr>
             <tr><td>Program tab</td><td data-label="What it does">Shows your current program and its information. You can also change your program here by tapping the Change button. At the bottom is your next workouts and the ability to preview them.</td></tr>
-            <tr><td>Coach tab</td><td data-label="What it does">Tap <strong>Get AI Overview</strong> for an AI summary of your training — volume balance, progression, recovery, and what's next. Your stalled lifts, your current pain flags, your benchmark lift charts, and your PRs by exercise are also on the Coach tab.</td></tr>
+            <tr><td>Coach tab</td><td data-label="What it does">Tap <strong>Get AI Overview</strong> for an AI summary of your training — volume balance, progression, recovery, and what's next. Your stalled lifts, your current pain flags, your benchmark lift charts, and your Exercise PRs and Exercise History are also on the Coach tab.</td></tr>
             <tr><td>History tab</td><td data-label="What it does">Your workout history — and the source of truth for the whole app. Every finished workout and its information. Tap a workout card to see its details; delete a workout there and the workout is gone everywhere.</td></tr>
             <tr><td>Settings tab</td><td data-label="What it does">Your name, Notes for your coach, Goal, and Experience — all saved automatically. The Export Workout Data and Import Workout Data buttons and the Disclaimer card are also located here.</td></tr>
           </tbody>
@@ -313,7 +313,7 @@
       </section>
 
       <!-- 4 -->
-      <section class="chapter" id="exercise-list" data-search="exercise list no tabs workout exercise cards stats tips modify tempo pro tip form cues target last time swap alternative eccentric concentric strength trend best set estimated 1rm weights prescribed target how much weight history cap dumbbell 75 numbers from last time logging sets reps rir reps in reserve rest timer apple watch watch app install workout continue resume swap alternate alternatives modify default exercise slot superset pair">
+      <section class="chapter" id="exercise-list" data-search="exercise list no tabs workout exercise cards stats tips modify tempo pro tip form cues target last time swap alternative eccentric concentric completed weight graph best first best non-first best set estimated 1rm weights prescribed target how much weight history cap dumbbell 75 numbers from last time logging sets reps rir reps in reserve rest timer apple watch watch app install workout continue resume swap alternate alternatives modify default exercise slot superset pair">
         <div class="ch-head"><span class="ch-num">04</span><div><h2>Exercise List</h2><p>Starting a workout opens the Exercise List. Each exercise for the workout appears on its own card here.</p></div></div>
         <div class="sub">
           <h3 class="subhead" id="exercise-cards">Exercise cards</h3>
@@ -327,8 +327,7 @@
           <li><strong>Est. 1RM:</strong> your estimated one-rep max.</li>
           <li><strong>Best first:</strong> your best weight for the exercise's prescribed sets/reps when it was performed first in the workout, with the date of that workout under the number. Best first is never lower than Best non-first when both have a value.</li>
           <li><strong>Best non-first:</strong> your best weight for the exercise's prescribed sets/reps when it was performed non-first in the workout, with the date of that workout under the number. At the dumbbell cap, when you are doing more reps than the program calls for because the dumbbells are maxed out, Best first and Best non-first show your best completed set one rep below today's target instead of dashes.</li>
-          <li><strong>Strength trend:</strong> compound lifts only — your best weight per workout.</li>
-          <li><strong>Top set weight per workout:</strong> a chart of your top set weight for each workout.</li>
+          <li><strong>Completed weight:</strong> a line graph of the weights you successfully completed at the recommended sets and reps — a workout that did not successfully complete the exercise gets no point. It shows your last 10 successful completions. The orange line is the first-exercise completed weights and the black line is the non-first completed weights, with a key at the bottom of the graph. No successful completions, no graph.</li>
           <li><strong>Exercise History:</strong> a list of every workout where you performed this exercise.</li>
         </ul>
         <h4>Tips</h4>
@@ -339,13 +338,13 @@
         <h4>Pills</h4>
         <p>Six pills can appear on an exercise card: RAMP-IN, DELOAD, PLATEAU, Fatigue, Undertraining, and ⚠ PF. Every pill shows on every exercise card where it applies — the Exercise List, the Preview workout page, the Modify page, and History. No pill can be deleted on the Preview page or in History, and none after the exercise is started. Everywhere else, double tap a pill to delete it. See <a href="#status-labels">Ramp-in/Deload/Stalls/PF</a>.</p>
         <h4>Personal records</h4>
-        <p>You earn a <strong>★ PR</strong> badge for an entire exercise, never just a single set, when all three conditions are met:</p>
+        <p>Every exercise can earn a <strong>★ PR</strong> badge — first or non-first in the workout, every muscle group, Calves and Abs included. There is one PR per exercise. You earn it for an entire exercise, never just a single set, when all of these are met:</p>
         <ul>
-          <li>It's the first exercise you do for that muscle group in the workout.</li>
           <li>You complete every set the workout calls for.</li>
           <li>Every set hits or beats the target reps.</li>
+          <li>Your lightest set is heavier than your best from every earlier time you did that exercise at the same sets and reps.</li>
         </ul>
-        <p>Only Chest, Back, Shoulders, Biceps, Triceps, Quads, Hamstrings, and Glutes can earn a PR — Calves and Abs cannot. The PR is recorded when it happens and shows on the exercise card and in History. It does not show on the exercise summary page.</p>
+        <p>Deload and ramp-in workouts do not count toward a PR, except a cancelled exercise's sets inside one, which were done at full targets. The PR is recorded when it happens and shows on the exercise card and in History. It does not show on the exercise summary page. Workouts already in History keep the PRs they earned under the old rule.</p>
         </div>
         <div class="sub">
           <h3 class="subhead" id="weights">How weights are picked</h3>
@@ -466,8 +465,8 @@
 
       <!-- 6 -->
       <section class="chapter" id="coach" data-search="coach tab ai overview get ai overview stalled lifts benchmark estimated 1rm one rep max epley benchmark lifts trend chart coach squat bench deadlift shoulder press plateau stalled stall 10 percent drop coach tab remove plateau best set cycle pain flag bothered mark with pain flag pf alternate default coach exercises that bothered you">
-        <div class="ch-head"><span class="ch-num">06</span><div><h2>Coach</h2><p>Tap <strong>Get AI Overview</strong> for an AI summary of your training — volume balance, progression, recovery, and what's next. Your stalled lifts, your current pain flags, your benchmark lift charts, and your PRs by exercise are also on the Coach tab.</p></div></div>
-        <p>The Coach tab sections run in this order: Stalled lifts (only when a lift has stalled), AI Coach, Estimated 1RM, Pain flags, Cycle training or Phased training, Same workouts every cycle or Exercise rotation, and PRs by Exercise last. One card is open when you open the Coach tab: the “X lifts stalled” card when a lift has stalled, otherwise the AI Coach card.</p>
+        <div class="ch-head"><span class="ch-num">06</span><div><h2>Coach</h2><p>Tap <strong>Get AI Overview</strong> for an AI summary of your training — volume balance, progression, recovery, and what's next. Your stalled lifts, your current pain flags, your benchmark lift charts, and your Exercise PRs and Exercise History are also on the Coach tab.</p></div></div>
+        <p>The Coach tab sections run in this order: Stalled lifts (only when a lift has stalled), AI Coach, Estimated 1RM, Pain flags, Cycle training or Phased training, Same workouts every cycle or Exercise rotation, Exercise PRs, and Exercise History last. One card is open when you open the Coach tab: the “X lifts stalled” card when a lift has stalled, otherwise the AI Coach card.</p>
         <div class="sub">
           <h3 class="subhead" id="stalled-lifts">Stalled lifts</h3>
           <p class="sub-lede">Lifts that have stopped improving.</p>
@@ -543,12 +542,23 @@
           <p class="sub-lede">Which exercises change when a new phase starts, and which never do. In a program where nothing rotates, it says "No exercises rotate in this program."</p>
         </div>
         <div class="sub">
-          <h3 class="subhead" id="prs-by-exercise">PRs by Exercise</h3>
-          <p class="sub-lede">Your personal records, exercise by exercise. This section is last on the Coach tab and only appears when you have PRs.</p>
+          <h3 class="subhead" id="exercise-prs">Exercise PRs</h3>
+          <p class="sub-lede">Your personal records, exercise by exercise. This section only appears when you have PRs.</p>
           <ul>
             <li>Each exercise gets its own card, with a row for each sets-and-reps pairing it has a PR at — one row for when the exercise was done first for its muscle group, and one for when it was done later. First rows are shaded gray; later rows are plain white.</li>
             <li>A row counts only completed pairings: every set the workout called for done, and every set at the target reps or more. The weight shown is the lightest set.</li>
-            <li>Only Chest, Back, Shoulders, Biceps, Triceps, Quads, Hamstrings, and Glutes appear here — Calves and Abs do not earn PRs.</li>
+            <li>Every muscle group appears here, Calves and Abs included.</li>
+          </ul>
+        </div>
+        <div class="sub">
+          <h3 class="subhead" id="exercise-history">Exercise History</h3>
+          <p class="sub-lede">Every exercise you have done, with its history. This section is last on the Coach tab.</p>
+          <ul>
+            <li>One card per exercise you have done, alphabetical by the name shown in the app, collapsed by default. Zero cards open or one card open, never more.</li>
+            <li>The open card looks like the Stats page: Workouts count, Est. 1RM, Best first and Best non-first boxes, the Completed weight graph, then the history rows newest first showing the same information as the Stats page.</li>
+            <li>Best first and Best non-first show the heaviest weight you successfully completed, each workout judged by its own recorded sets and reps. The Completed weight graph figures the same way.</li>
+            <li>Best first is selected by default when the card opens. Tap Best first or Best non-first to highlight the matching rows underneath.</li>
+            <li>The first 10 history rows load. Tap <strong>Show more</strong> to load the next 10.</li>
           </ul>
         </div>
       </section>
