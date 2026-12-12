@@ -141,7 +141,7 @@
       const id = await sha256(email);
       const url = "https://firestore.googleapis.com/v1/projects/" + PROJECT +
         "/databases/(default)/documents/waitlist?documentId=" + id +
-        "&currentDocument.exists=false&key=" + API_KEY;
+        "&key=" + API_KEY;
       const res = await fetch(url, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
